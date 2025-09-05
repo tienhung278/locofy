@@ -1,0 +1,26 @@
+.canvas {
+  position: relative;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  border: 1px solid #ddd;
+  margin: 0 auto;
+}
+
+/* Preview Node */
+.node {
+  cursor: pointer;
+  user-select: none;
+}
+.node.selected {
+  outline: 2px solid #2196f3;
+  box-shadow: 0 0 0 2px rgba(33,150,243,0.2);
+}
+.node-image {
+  background-size: cover;
+  background-position: center;
+}
+.node-button {
+  border: 1px solid #ccc;
+}
+.node-input {
+  border: 1px solid #ccc;
+}

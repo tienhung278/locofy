@@ -1,0 +1,54 @@
+.tree {
+}
+.tree-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.tree-item {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  border-radius: 4px;
+  padding: 2px 4px;
+}
+.tree-item.selected {
+  background: #e3f2ff;
+}
+.tree-toggle {
+  width: 16px;
+  display: inline-block;
+  text-align: center;
+}
+.tree-toggle.placeholder {
+  width: 16px;
+  display: inline-block;
+}
+.tree-name {
+  font-weight: 500;
+}
+.tree-type {
+  margin-left: 6px;
+  font-size: 12px;
+  color: #666;
+}
+.tree-badge {
+  margin-left: 6px;
+  font-size: 11px;
+  color: #1565c0;
+  border: 1px solid #90caf9;
+  padding: 0 4px;
+  border-radius: 3px;
+  background: #e3f2fd;
+}
+/* indent helpers */
+.pl-0 { padding-left: 0; }
+.pl-12 { padding-left: 12px; }
+.pl-24 { padding-left: 24px; }
+.pl-36 { padding-left: 36px; }
+.pl-48 { padding-left: 48px; }
+.pl-60 { padding-left: 60px; }
+.pl-72 { padding-left: 72px; }
+.pl-84 { padding-left: 84px; }
+.pl-96 { padding-left: 96px; }
+.pl-108 { padding-left: 108px; }
+.pl-120 { padding-left: 120px; }

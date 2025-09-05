@@ -1,0 +1,47 @@
+.inspector-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.section {
+  margin-bottom: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 8px;
+  background: #fafafa;
+}
+.section-title {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.label {
+  width: 90px;
+  font-size: 12px;
+  color: #555;
+}
+.input-flex {
+  flex: 1;
+}
+.input-key {
+  width: 95px;
+  background: #f0f0f0;
+  border: 1px solid #ddd;
+}
+.input-small {
+  width: 95px;
+}
+.no-styles {
+  color: #666;
+  font-size: 12px;
+}
+.row.stretch {
+  align-items: stretch;
+}
+.mt-8 {
+  margin-top: 8px;
+}
